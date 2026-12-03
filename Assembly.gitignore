@@ -109,23 +109,17 @@ core.*
 *.swo
 
 # Build directories
-build/
-Build/
+[Bb]uild/
 BUILD/
-bin/
-Bin/
+[Bb]in/
 BIN/
-obj/
-Obj/
+[Oo]bj/
 OBJ/
 out/
-output/
-Output/
+[Oo]utput/
 dist/
-release/
-debug/
-Debug/
-Release/
+[Rr]elease/
+[Dd]ebug/
 
 # IDE and assembler-specific project files
 *.workspace
